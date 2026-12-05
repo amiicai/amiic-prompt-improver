@@ -2,6 +2,11 @@
 
 A free browser tool by AMIIC AI. Paste a rough prompt, pick a goal, tone and length, and get a clearer prompt back with a plain-English list of what changed. Anything the tool cannot know is marked as a [placeholder] for you to fill in.
 
+
+[![Live demo](https://img.shields.io/badge/live-demo-brightgreen)](https://amiic-prompt-improver.pages.dev) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+![Screenshot](screenshot.png)
+
 Live: https://amiic-prompt-improver.pages.dev
 
 ## Use it
